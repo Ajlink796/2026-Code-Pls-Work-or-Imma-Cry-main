@@ -38,6 +38,10 @@ public class RobotContainer {
   // The driver's controller
   XboxController m_driverController = new XboxController(OIConstants.kDriverControllerPort);
 
+  public XboxController getDriverController (){
+    return driverController;
+  }
+
   /**
    * The container for the robot. Contains subsystems, OI devices, and commands.
    */
